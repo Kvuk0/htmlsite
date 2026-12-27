@@ -1,5 +1,6 @@
 /* PROJECT ONE – основная таблица стилей */
 
+@layer reset, base, components;
 :root {
   color-scheme: light dark;
 
@@ -215,7 +216,7 @@ footer a {
 }
 
 /* Адаптивность шапки */
-@media (width >= 48rem) {
+@media (min-width: 48rem) {
   header {
     flex-direction: row;
     align-items: center;
@@ -392,16 +393,102 @@ details[open] > :not(summary) {
 
 /* Отказ от движения */
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    transition-duration: 1ms !important;
-    animation-duration: 1ms !important;
-    animation-iteration-count: 1 !important;
+  html {
+    scroll-behavior: auto;
   }
-  :root { scroll-behavior: auto; }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 1ms;
+    animation-duration: 1ms;
+    animation-iteration-count: 1;
+  }
 }
 
 /* Плавная прокрутка */
 :root {
   scroll-behavior: smooth;
   scroll-padding-block-start: var(--space-l);
+}
+
+@layer reset {
+  :where(body, h1, h2, h3, p, ul, ol, figure, blockquote) {
+    margin-block: 0;
+  }
+}
+
+@layer base {
+  :where(img, video, iframe) {
+    display: block;
+    max-inline-size: 100%;
+  }
+
+  nav a {
+    color: var(--color-accent);
+    text-decoration: none;
+  }
+
+  nav a[aria-current="page"] {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.2em;
+  }
+}
+
+@layer components {
+  /* Сетка для секции с карточками */
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+    gap: var(--space-m);
+  }
+
+  .cards > h2 {
+    grid-column: 1 / -1;
+  }
+
+  /* Карточка с изображением — object-fit/aspect-ratio */
+  .card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2xs);
+    inline-size: 100%;
+    background-color: var(--color-surface);
+    border-radius: var(--radius-m);
+    overflow: clip;
+  }
+
+  .card__media {
+    display: block;
+    inline-size: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+  }
+
+  .card__caption {
+    padding-block: var(--space-2xs);
+    padding-inline: var(--space-s);
+    font-size: 0.875em;
+  }
+
+  /* Ссылки меню — цель не меньше 44px */
+  .menu__list {
+    list-style: none;
+    padding-inline-start: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-xs);
+  }
+
+  .menu__item {
+    display: flex;
+  }
+
+  .menu__link {
+    display: inline-flex;
+    align-items: center;
+    min-block-size: 44px;
+    padding-inline: var(--space-xs);
+  }
 }

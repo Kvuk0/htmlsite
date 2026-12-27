@@ -157,3 +157,68 @@ input, button, textarea, select {
   accent-color: var(--color-accent);
   caret-color: var(--color-accent);
 }
+/* Шапка */
+header {
+  background-image: linear-gradient(to bottom, var(--color-surface), var(--color-bg));
+  padding-inline: var(--page-gutter);
+  padding-block: var(--space-m);
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: var(--space-xs);
+}
+
+/* Меню */
+nav ul {
+  list-style: none;
+  padding-inline-start: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+}
+
+nav a {
+  text-decoration: none;
+  font-weight: 700;
+}
+
+nav a[aria-current="page"] {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.2em;
+}
+
+/* Основная часть */
+main {
+  max-inline-size: var(--page-measure);
+  margin-inline: auto;
+  padding-inline: var(--page-gutter);
+  padding-block: var(--space-l);
+}
+
+section + section {
+  margin-block-start: var(--space-l);
+}
+
+/* Подвал */
+footer {
+  background-color: var(--color-footer-bg);
+  color: var(--color-footer-text);
+  padding-inline: var(--page-gutter);
+  padding-block: var(--space-m);
+  font-size: 0.875em;
+}
+
+footer a {
+  color: currentColor;
+}
+
+/* Адаптивность шапки */
+@media (width >= 48rem) {
+  header {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-m);
+  }
+}

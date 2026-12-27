@@ -3,14 +3,14 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Материалы – Название проекта</title>
-    <meta name="description" content="Своё описание этой страницы.">
+    <title>Источники вдохновения для PROJECT ONE</title>
+    <meta name="description" content="На данной странице немного подробнее об источниках вдохновения.">
     <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
   </head>
   <body>
     <header>
       <a href="#content">Перейти к основному содержанию</a>
-      <h1>Материалы</h1>
+      <h1>Источники вдохновения</h1>
       <nav aria-label="Разделы сайта">
         <ul>
           <li><a href="index.html">Главная</a></li>
@@ -20,9 +20,71 @@
       </nav>
     </header>
     <main id="content">
+      <section>
+                <h2>Иллюстрации и атмосфера</h2>
+        <figure>
+          <img src="img/marathon.jpg" width="640" height="360" alt="Скриншот шутера Marathon (1994): вид от первого лица с интерфейсом и пистолетом в коридоре станции">
+          <figcaption>Хочу как в оригинальном Marathon (1994): весело бегать, страшно пугаться и все под какой-то очень забавный саундтрек.</figcaption>
+        </figure>
+        <figure>
+          <img src="img/morrowind.jpg" width="640" height="360" loading="lazy" alt="Туманная прибрежная деревня с деревянными домами и гигантским существом на фоне">
+          <figcaption>Morrowind — основной источник вдохновения в плане ощущения от исследования мира.</figcaption>
+        </figure>
+        <figure>
+          <img src="img/pathologic.jpg" width="640" height="360" loading="lazy" alt="Туманный осенний двор с каменной стеной, статуей и деревьями с красными листьями">
+          <figcaption>«Мор. Утопия» для меня великолепный пример досконально проработанной мифологии, которую, к сожалению не удалось досаточно обжить.</figcaption>
+        </figure>
+      </section>
+      <section>
+        <h2>А еще в игре будет свой выдуманный язык. Но его пока нет.</h2>
+        <video width="640" height="360" poster="https://oletol.github.io/HTML_Course/assets/media/poster.jpg" controls>
+          <source src="https://oletol.github.io/HTML_Course/assets/media/lingua.webm" type="video/webm">
+          <source src="https://oletol.github.io/HTML_Course/assets/media/lingua.mp4" type="video/mp4">
+          <track src="https://oletol.github.io/HTML_Course/assets/media/lingua.ru.vtt" kind="subtitles" srclang="ru" label="Русский" default>
+          <track src="https://oletol.github.io/HTML_Course/assets/media/lingua.en.vtt" kind="subtitles" srclang="en" label="English">
+          <p>Видео не воспроизводится. <a href="https://oletol.github.io/HTML_Course/assets/media/lingua.mp4">Скачать видео, MP4</a></p>
+        </video>
+        <audio src="https://oletol.github.io/HTML_Course/assets/media/chime.mp3" controls>
+          Звуковой фрагмент не воспроизводится. <a href="https://oletol.github.io/HTML_Course/assets/media/chime.mp3">Скачать звук, MP3</a>
+        </audio>
+      </section>
+      <section>
+        <h2>Расписание для сонных консультаций</h2>
+        <iframe src="https://oletol.github.io/HTML_Course/assets/embed/schedule.html" title="Расписание консультаций" width="600" height="260" loading="lazy" sandbox></iframe>
+        <p><a href="https://oletol.github.io/HTML_Course/assets/embed/schedule.html">Расписание консультаций на отдельной странице</a></p>
+        <table>
+          <caption>Расписание консультаций</caption>
+          <thead>
+            <tr>
+              <th scope="col">День</th>
+              <th scope="col">Время</th>
+              <th scope="col">Формат</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Пятница</th>
+              <td>С утра</td>
+              <td>До вечера</td>
+            </tr>
+            <tr>
+              <th scope="row">Понедельник</th>
+              <td>С часу</td>
+              <td>До минуты</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+      <section>
+        <h2>Языки и источники</h2>
+        <p>Рабочее название проекта – <span lang="en">PROJECT ONE</span>.</p>
+        <p>Записи размечены в программе <span translate="no">ELAN</span>, требования к доступности сайта – по стандарту <abbr title="Web Content Accessibility Guidelines">WCAG</abbr>.</p>
+        <p>Ближайшая консультация – <time datetime="2027-03-15T18:30">15 марта 2042 года в 18:30</time>.</p>
+        <p>Справочный материал: <a href="https://en.wikipedia.org/wiki/Immersive_sim" hreflang="en" lang="en">Про Immersive Sim на Википедии</a></p>
+      </section>
     </main>
     <footer>
-      <p>Контакты: <a href="mailto:info@example.org">info@example.org</a></p>
+      <p>Контакты: <a href="mailto:info@example.org">несуществующийимейл@сон.ру</a></p>
     </footer>
   </body>
 </html>
